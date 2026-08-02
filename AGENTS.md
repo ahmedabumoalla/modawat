@@ -1,5 +1,28 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# AGENTS.md — تعليمات دائمة لمشروع مداواة
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+## المهمة
+هذا المشروع تجربة تفاعلية لمؤتمر مستشفى مداواة، وليس موقع شركة تقليديًا.
+
+## قواعد إلزامية
+- اقرأ `CODEX_MASTER_PROMPT.md` كاملًا قبل التنفيذ.
+- استخدم الصور الحقيقية في `public/assets`.
+- لا تستبدل صورة المجمع الجوية بصورة أخرى.
+- لا تغيّر شكل الموقع الحقيقي إلى مجمع خيالي.
+- اجعل التجربة عربية RTL ومصممة أولًا لـ iPad أفقي.
+- استخدم GSAP للحركة الأساسية.
+- استخدم Three.js بصورة خفيفة فقط.
+- اجعل المحتوى Data Driven.
+- لا تضع ادعاءات طبية غير معتمدة.
+- لا تتوقف عند Scaffold أو Placeholder بصري ناقص.
+- لا تحذف الملفات أو الصور الأصلية.
+- لا تغيّر المكتبات الأساسية إلا لسبب موثق.
+- شغّل lint وtypecheck وbuild وأصلح النتائج.
+- سجّل التقدم في `docs/IMPLEMENTATION_PLAN.md` و`docs/BUILD_REPORT.md`.
+
+## جودة الواجهة
+- لا Emoji في الواجهة النهائية.
+- لا Hover-only.
+- أهداف لمس لا تقل عن 56px.
+- لا ازدحام أو نصوص صغيرة.
+- لا تأثيرات ثقيلة تضر أداء iPad.
+- لا تنقل تقليدي يعيد تحميل الصفحة.

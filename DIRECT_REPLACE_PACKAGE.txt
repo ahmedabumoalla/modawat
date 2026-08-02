@@ -1,0 +1,2 @@
+This archive contains the project files at the ZIP root.
+Extract or mirror them directly into C:\madaawah.

@@ -1,0 +1,68 @@
+import type { ExperienceItem } from "@/types/experience";
+
+const s = "/assets/sports";
+
+export const sports: ExperienceItem[] = [
+  {
+    id: "football",
+    slug: "football",
+    title: "كرة القدم",
+    subtitle: "ملعب ومساحات محيطة",
+    description: "جولة بصرية في ملعب كرة القدم والممر المشترك والمساحات الرياضية المحيطة.",
+    shortDescription: "الملعب والممرات المحيطة",
+    coverImage: `${s}/padel-football-corridor.webp`,
+    gallery: [
+      `${s}/padel-football-corridor.webp`,
+      `${s}/sports-walkway.webp`,
+      `${s}/sports-fountain-night.webp`,
+      `${s}/sports-corridor.webp`,
+    ],
+    features: ["مساحة رياضية مفتوحة", "إضاءة ليلية", "ممرات منظمة"],
+    services: ["استعراض الملعب", "جولة في المحيط"],
+    status: "approved",
+    theme: "sports",
+    targetScene: "sport-detail",
+    icon: "football",
+  },
+  {
+    id: "basketball",
+    slug: "basketball",
+    title: "كرة السلة",
+    subtitle: "ملعب مضاء داخل المجمع",
+    description: "استكشف ملعب كرة السلة من داخل السياج الرياضي ومع المشهد الليلي للمجمع.",
+    shortDescription: "جولة داخل ملعب السلة",
+    coverImage: `${s}/basketball-court.webp`,
+    gallery: [
+      `${s}/basketball-court.webp`,
+      `${s}/sports-fountain-night.webp`,
+      `${s}/sports-walkway.webp`,
+    ],
+    features: ["إضاءة ليلية", "أرضية مهيأة", "موقع قريب من بقية الملاعب"],
+    services: ["استعراض الملعب", "مشاهد ليلية"],
+    status: "approved",
+    theme: "sports",
+    targetScene: "sport-detail",
+    icon: "trophy",
+  },
+  {
+    id: "padel",
+    slug: "padel",
+    title: "البادل",
+    subtitle: "ملعب زجاجي بإضاءة احترافية",
+    description: "جولة بين ملعب البادل والممرات المتصلة به، مع صور ليلية توضح تفاصيل المساحة.",
+    shortDescription: "الملعب الزجاجي والممرات",
+    coverImage: `${s}/padel-court-corner.webp`,
+    gallery: [
+      `${s}/padel-court-corner.webp`,
+      `${s}/sports-walkway.webp`,
+      `${s}/padel-football-corridor.webp`,
+      `${s}/sports-corridor.webp`,
+    ],
+    features: ["ملعب زجاجي", "إضاءة ليلية", "وصول مباشر من الممشى"],
+    services: ["استعراض الملعب", "جولة في الممرات"],
+    status: "approved",
+    theme: "sports",
+    targetScene: "sport-detail",
+    icon: "activity",
+  },
+];

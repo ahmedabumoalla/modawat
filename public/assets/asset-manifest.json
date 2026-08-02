@@ -1,0 +1,704 @@
+[
+  {
+    "source": "سلطان الصدامي - 1 -154-2.JPG",
+    "photoId": 154,
+    "category": "hospital/exterior",
+    "path": "/assets/hospital/exterior/main-entrance-courtyard.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 234372
+  },
+  {
+    "source": "سلطان الصدامي - 1 -169-2.JPG",
+    "photoId": 169,
+    "category": "hospital/exterior",
+    "path": "/assets/hospital/exterior/night-garden-front.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 569292
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -146-2.JPG",
+    "photoId": 146,
+    "category": "hospital/exterior",
+    "path": "/assets/hospital/exterior/hospital-wide-front.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 306506
+  },
+  {
+    "source": "سلطان الصدامي - 1 -155-2.JPG",
+    "photoId": 155,
+    "category": "hospital/exterior",
+    "path": "/assets/hospital/exterior/entrance-transport-cart.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 276604
+  },
+  {
+    "source": "سلطان الصدامي - 1 -178-2.JPG",
+    "photoId": 178,
+    "category": "hospital/reception",
+    "path": "/assets/hospital/reception/main-reception.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 165500
+  },
+  {
+    "source": "سلطان الصدامي - 1 -161-2.JPG",
+    "photoId": 161,
+    "category": "hospital/reception",
+    "path": "/assets/hospital/reception/reception-corridor.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 157106
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -179-2.JPG",
+    "photoId": 179,
+    "category": "hospital/reception",
+    "path": "/assets/hospital/reception/nursing-desk.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 79952
+  },
+  {
+    "source": "سلطان الصدامي - 1 -163-2.JPG",
+    "photoId": 163,
+    "category": "hospital/reception",
+    "path": "/assets/hospital/reception/outpatient-reception.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 167500
+  },
+  {
+    "source": "سلطان الصدامي - 1 -157-2.JPG",
+    "photoId": 157,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/inpatient-room-classic.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 186854
+  },
+  {
+    "source": "سلطان الصدامي - 1 -158-2.JPG",
+    "photoId": 158,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/inpatient-room-window.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 208112
+  },
+  {
+    "source": "سلطان الصدامي - 1 -156-2.JPG",
+    "photoId": 156,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/patient-lounge.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 196696
+  },
+  {
+    "source": "سلطان الصدامي - 1 -159-2.JPG",
+    "photoId": 159,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/inpatient-room-premium.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 221054
+  },
+  {
+    "source": "سلطان الصدامي - 1 -162-2.JPG",
+    "photoId": 162,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/waiting-lounge.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 139450
+  },
+  {
+    "source": "سلطان الصدامي - 1 -160-2.JPG",
+    "photoId": 160,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/inpatient-room-modern.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 148596
+  },
+  {
+    "source": "سلطان الصدامي - 1 -177-2.JPG",
+    "photoId": 177,
+    "category": "hospital/inpatient",
+    "path": "/assets/hospital/inpatient/clinical-corridor.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 109066
+  },
+  {
+    "source": "سلطان الصدامي - 1 -168-2.JPG",
+    "photoId": 168,
+    "category": "hospital/clinics",
+    "path": "/assets/hospital/clinics/consultation-room.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 193092
+  },
+  {
+    "source": "سلطان الصدامي - 1 -165-2.JPG",
+    "photoId": 165,
+    "category": "hospital/clinics",
+    "path": "/assets/hospital/clinics/clinic-waiting-area.webp",
+    "width": 2200,
+    "height": 1465,
+    "bytes": 168328
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -166-2.JPG",
+    "photoId": 166,
+    "category": "hospital/diagnostics",
+    "path": "/assets/hospital/diagnostics/radiology-room.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 170738
+  },
+  {
+    "source": "سلطان الصدامي - 1 -167-2.JPG",
+    "photoId": 167,
+    "category": "hospital/diagnostics",
+    "path": "/assets/hospital/diagnostics/laboratory-analyzer.webp",
+    "width": 2200,
+    "height": 1436,
+    "bytes": 63742
+  },
+  {
+    "source": "سلطان الصدامي - 1 -164-2.JPG",
+    "photoId": 164,
+    "category": "hospital/diagnostics",
+    "path": "/assets/hospital/diagnostics/chemistry-laboratory.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 78680
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -176-2.JPG",
+    "photoId": 176,
+    "category": "hospital/emergency",
+    "path": "/assets/hospital/emergency/emergency-entrance.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 154634
+  },
+  {
+    "source": "سلطان الصدامي - 1 -155-2.JPG",
+    "photoId": 155,
+    "category": "hospital/transport",
+    "path": "/assets/hospital/transport/internal-transport-cart.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 276604
+  },
+  {
+    "source": "سلطان الصدامي - 1 -110.JPG",
+    "photoId": 110,
+    "category": "restaurants/complex",
+    "path": "/assets/restaurants/complex/restaurant-complex-angle.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 404628
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -107.JPG",
+    "photoId": 107,
+    "category": "restaurants/complex",
+    "path": "/assets/restaurants/complex/restaurant-complex-front.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 341210
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -111.JPG",
+    "photoId": 111,
+    "category": "restaurants/complex",
+    "path": "/assets/restaurants/complex/restaurant-complex-side.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 375098
+  },
+  {
+    "source": "سلطان الصدامي - 1 -130-2.JPG",
+    "photoId": 130,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/lounge-wide.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 245438
+  },
+  {
+    "source": "سلطان الصدامي - 1 -133-2.JPG",
+    "photoId": 133,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/dining-hall.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 240516
+  },
+  {
+    "source": "سلطان الصدامي - 1 -125-2.JPG",
+    "photoId": 125,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/bakery-facade.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 252976
+  },
+  {
+    "source": "سلطان الصدامي - 1 -148-2.JPG",
+    "photoId": 148,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/signature-dishes.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 288848
+  },
+  {
+    "source": "سلطان الصدامي - 1 -134-2.JPG",
+    "photoId": 134,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/dining-hall-second.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 268036
+  },
+  {
+    "source": "سلطان الصدامي - 1 -140-2.JPG",
+    "photoId": 140,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/main-aisle.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 351160
+  },
+  {
+    "source": "سلطان الصدامي - 1 -135-2.JPG",
+    "photoId": 135,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/lounge-night.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 252958
+  },
+  {
+    "source": "سلطان الصدامي - 1 -151-2.JPG",
+    "photoId": 151,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/table-setting.webp",
+    "width": 2200,
+    "height": 1502,
+    "bytes": 224702
+  },
+  {
+    "source": "سلطان الصدامي - 1 -131-2.JPG",
+    "photoId": 131,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/open-kitchen.webp",
+    "width": 2200,
+    "height": 1469,
+    "bytes": 305138
+  },
+  {
+    "source": "سلطان الصدامي - 1 -139-2.JPG",
+    "photoId": 139,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/restaurant-aisle.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 386588
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -152-2.JPG",
+    "photoId": 152,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/window-table.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 294136
+  },
+  {
+    "source": "سلطان الصدامي - 1 -104.JPG",
+    "photoId": 104,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/dining-corner.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 318420
+  },
+  {
+    "source": "سلطان الصدامي - 1 -153-2.JPG",
+    "photoId": 153,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/feature-staircase.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 244512
+  },
+  {
+    "source": "سلطان الصدامي - 1 -150-2.JPG",
+    "photoId": 150,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/red-corridor.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 133692
+  },
+  {
+    "source": "سلطان الصدامي - 1 -105.JPG",
+    "photoId": 105,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/glass-entrance.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 293170
+  },
+  {
+    "source": "سلطان الصدامي - 1 -102.JPG",
+    "photoId": 102,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/service-counter.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 278992
+  },
+  {
+    "source": "سلطان الصدامي - 1 -149-2.JPG",
+    "photoId": 149,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/signature-spread.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 145280
+  },
+  {
+    "source": "سلطان الصدامي - 1 -106.JPG",
+    "photoId": 106,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/glass-facade.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 340776
+  },
+  {
+    "source": "سلطان الصدامي - 1 -141-2.JPG",
+    "photoId": 141,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/main-entrance.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 328300
+  },
+  {
+    "source": "سلطان الصدامي - 1 -124-2.JPG",
+    "photoId": 124,
+    "category": "restaurants/helm",
+    "path": "/assets/restaurants/helm/helm-bakery.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 298104
+  },
+  {
+    "source": "سلطان الصدامي - 1 -137-2.JPG",
+    "photoId": 137,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-platter.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 180028
+  },
+  {
+    "source": "سلطان الصدامي - 1 -143-2.JPG",
+    "photoId": 143,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/grill-platter.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 195722
+  },
+  {
+    "source": "سلطان الصدامي - 1 -142-2.JPG",
+    "photoId": 142,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-meal.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 184034
+  },
+  {
+    "source": "سلطان الصدامي - 1 -126-2.JPG",
+    "photoId": 126,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-interior.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 298974
+  },
+  {
+    "source": "سلطان الصدامي - 1 -144-2.JPG",
+    "photoId": 144,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-table.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 234356
+  },
+  {
+    "source": "سلطان الصدامي - 1 -147-2.JPG",
+    "photoId": 147,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/grilled-dish.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 152798
+  },
+  {
+    "source": "سلطان الصدامي - 1 -132-2.JPG",
+    "photoId": 132,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-meal-second.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 178500
+  },
+  {
+    "source": "سلطان الصدامي - 1 -145-2.JPG",
+    "photoId": 145,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-feast.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 218086
+  },
+  {
+    "source": "سلطان الصدامي - 1 -138-2.JPG",
+    "photoId": 138,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-platter-close.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 211840
+  },
+  {
+    "source": "سلطان الصدامي - 1 -127-2.JPG",
+    "photoId": 127,
+    "category": "restaurants/garden",
+    "path": "/assets/restaurants/garden/garden-seating.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 307502
+  },
+  {
+    "source": "سلطان الصدامي - 1 -129-2.JPG",
+    "photoId": 129,
+    "category": "restaurants/wajabna",
+    "path": "/assets/restaurants/wajabna/pizza-table.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 153994
+  },
+  {
+    "source": "سلطان الصدامي - 1 -109.JPG",
+    "photoId": 109,
+    "category": "restaurants/wajabna",
+    "path": "/assets/restaurants/wajabna/wajabna-facade.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 398764
+  },
+  {
+    "source": "سلطان الصدامي - 1 -128-2.JPG",
+    "photoId": 128,
+    "category": "restaurants/wajabna",
+    "path": "/assets/restaurants/wajabna/signature-pizza.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 162110
+  },
+  {
+    "source": "سلطان الصدامي - 1 -122-2.JPG",
+    "photoId": 122,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/chocolate-dessert.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 168022
+  },
+  {
+    "source": "سلطان الصدامي - 1 -123-2.JPG",
+    "photoId": 123,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/croissant.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 139056
+  },
+  {
+    "source": "سلطان الصدامي - 1 -108.JPG",
+    "photoId": 108,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/cafe-19-facade.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 575562
+  },
+  {
+    "source": "سلطان الصدامي - 1 -112.JPG",
+    "photoId": 112,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/dessert-coffee.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 75514
+  },
+  {
+    "source": "سلطان الصدامي - 1 -119-2.JPG",
+    "photoId": 119,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/dessert-latte.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 65330
+  },
+  {
+    "source": "سلطان الصدامي - 1 -121-2.JPG",
+    "photoId": 121,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/coffee-pair.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 63118
+  },
+  {
+    "source": "سلطان الصدامي - 1 -115-2.JPG",
+    "photoId": 115,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/pistachio-dessert.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 57678
+  },
+  {
+    "source": "سلطان الصدامي - 1 -116-2.JPG",
+    "photoId": 116,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/dessert-drinks.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 98340
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -118-2.JPG",
+    "photoId": 118,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/berry-drink.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 77162
+  },
+  {
+    "source": "سلطان الصدامي - 1 -120-2.JPG",
+    "photoId": 120,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/garden-drink.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 115802
+  },
+  {
+    "source": "سلطان الصدامي - 1 -114-2.JPG",
+    "photoId": 114,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/pistachio-coffee.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 59470
+  },
+  {
+    "source": "سلطان الصدامي - 1 -113.JPG",
+    "photoId": 113,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/tiramisu-coffee.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 53994
+  },
+  {
+    "source": "سلطان الصدامي - 1 -117-2.JPG",
+    "photoId": 117,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/outdoor-drink.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 86384
+  },
+  {
+    "source": "سلطان الصدامي - 1 -103.JPG",
+    "photoId": 103,
+    "category": "restaurants/cafe-19",
+    "path": "/assets/restaurants/cafe-19/coffee-bar.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 256814
+  },
+  {
+    "source": "سلطان الصدامي - 1 -175-2.JPG",
+    "photoId": 175,
+    "category": "sports",
+    "path": "/assets/sports/sports-fountain-night.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 419290
+  },
+  {
+    "source": "سلطان الصدامي - 1 -174-2.JPG",
+    "photoId": 174,
+    "category": "sports",
+    "path": "/assets/sports/basketball-court.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 271928
+  },
+  {
+    "source": "سلطان الصدامي - 1 -170-2.JPG",
+    "photoId": 170,
+    "category": "sports",
+    "path": "/assets/sports/padel-court-corner.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 417710
+  },
+  {
+    "source": "1 سلطان الصدامي - 1 -172-2.JPG",
+    "photoId": 172,
+    "category": "sports",
+    "path": "/assets/sports/sports-corridor.webp",
+    "width": 2200,
+    "height": 1454,
+    "bytes": 648880
+  },
+  {
+    "source": "سلطان الصدامي - 1 -173-2.JPG",
+    "photoId": 173,
+    "category": "sports",
+    "path": "/assets/sports/sports-walkway.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 562936
+  },
+  {
+    "source": "سلطان الصدامي - 1 -171-2.JPG",
+    "photoId": 171,
+    "category": "sports",
+    "path": "/assets/sports/padel-football-corridor.webp",
+    "width": 2200,
+    "height": 1467,
+    "bytes": 598048
+  }
+]

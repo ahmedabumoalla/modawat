@@ -1,0 +1,87 @@
+import type { ExperienceItem } from "@/types/experience";
+
+const r = "/assets/restaurants";
+
+export const restaurants: ExperienceItem[] = [
+  {
+    id: "helm",
+    slug: "helm",
+    title: "مطعم حلم",
+    subtitle: "ضيافة بطابع أنيق",
+    description: "تجربة بصرية غنية تجمع الجلسات الراقية والتفاصيل المعمارية والمطبخ المفتوح وأطباق المكان.",
+    shortDescription: "جلسات ومطبخ وتجربة متكاملة",
+    coverImage: `${r}/helm/dining-hall.webp`,
+    gallery: [
+      `${r}/helm/dining-hall.webp`, `${r}/helm/lounge-wide.webp`, `${r}/helm/main-entrance.webp`,
+      `${r}/helm/lounge-night.webp`, `${r}/helm/open-kitchen.webp`, `${r}/helm/signature-spread.webp`,
+      `${r}/helm/window-table.webp`, `${r}/helm/feature-staircase.webp`, `${r}/helm/helm-bakery.webp`,
+    ],
+    features: ["جلسات داخلية متنوعة", "مطبخ مفتوح", "تفاصيل معمارية مميزة"],
+    services: ["وجبات", "حلويات ومخبوزات", "مشروبات"],
+    status: "approved",
+    theme: "restaurant",
+    targetScene: "restaurant-detail",
+    icon: "restaurants",
+  },
+  {
+    id: "garden",
+    slug: "garden",
+    title: "مطعم الحديقة",
+    subtitle: "أجواء مشرقة ومذاقات متنوعة",
+    description: "مساحة ضيافة هادئة بألوان فاتحة وجلسات مريحة، مع مجموعة من الأطباق المصورة داخل المكان.",
+    shortDescription: "أجواء مريحة وأطباق متنوعة",
+    coverImage: `${r}/garden/garden-interior.webp`,
+    gallery: [
+      `${r}/garden/garden-interior.webp`, `${r}/garden/garden-seating.webp`, `${r}/garden/garden-feast.webp`,
+      `${r}/garden/garden-platter.webp`, `${r}/garden/grill-platter.webp`, `${r}/garden/garden-meal.webp`,
+      `${r}/garden/grilled-dish.webp`, `${r}/garden/garden-platter-close.webp`,
+    ],
+    features: ["جلسات داخلية مريحة", "تصميم مشرق", "خيارات مشاركة"],
+    services: ["وجبات رئيسية", "مشاوي", "أطباق مشاركة"],
+    status: "approved",
+    theme: "restaurant",
+    targetScene: "restaurant-detail",
+    icon: "restaurants",
+  },
+  {
+    id: "wajabna",
+    slug: "wajabna",
+    title: "ريحان وجبنة",
+    subtitle: "بيت البيتزا داخل المجمع",
+    description: "وجهة خفيفة بطابع عصري تقدم تجربة بيتزا مصورة من الواجهة وحتى تفاصيل التقديم.",
+    shortDescription: "بيتزا وجلسات خفيفة",
+    coverImage: `${r}/wajabna/signature-pizza.webp`,
+    gallery: [
+      `${r}/wajabna/signature-pizza.webp`,
+      `${r}/wajabna/pizza-table.webp`,
+      `${r}/wajabna/wajabna-facade.webp`,
+      `${r}/complex/restaurant-complex-front.webp`,
+    ],
+    features: ["وصول مباشر من واجهة المطاعم", "تجربة سريعة وواضحة"],
+    services: ["بيتزا", "وجبات خفيفة", "مشروبات"],
+    status: "approved",
+    theme: "restaurant",
+    targetScene: "restaurant-detail",
+    icon: "restaurants",
+  },
+];
+
+export const optionalCafe19: ExperienceItem = {
+  id: "cafe-19",
+  slug: "cafe-19",
+  title: "مقهى 19",
+  subtitle: "قهوة وحلويات",
+  description: "أرشيف صور منظم وجاهز للإضافة كوجهة رابعة بعد اعتماد العميل.",
+  shortDescription: "قهوة وحلويات مصورة",
+  coverImage: `${r}/cafe-19/coffee-bar.webp`,
+  gallery: [
+    `${r}/cafe-19/coffee-bar.webp`, `${r}/cafe-19/cafe-19-facade.webp`, `${r}/cafe-19/dessert-coffee.webp`,
+    `${r}/cafe-19/coffee-pair.webp`, `${r}/cafe-19/pistachio-dessert.webp`, `${r}/cafe-19/berry-drink.webp`,
+  ],
+  features: ["قهوة", "حلويات"],
+  services: ["مشروبات ساخنة", "حلويات"],
+  status: "draft",
+  theme: "restaurant",
+  targetScene: "restaurant-detail",
+  icon: "restaurants",
+};

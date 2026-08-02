@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# تجربة مداواة التفاعلية — النسخة النهائية للمؤتمر
 
-## Getting Started
+منصة عربية RTL مصممة أولًا لشاشة iPad أفقية، تحول مجمع مداواة إلى تجربة استكشاف سينمائية تعتمد على صورة الموقع الجوية الحقيقية وصور المرافق الأصلية.
 
-First, run the development server:
+## ما تحتويه التجربة
 
-```bash
+- خريطة 2.5D للمجمع مع المستشفى والمطاعم والمجمع الرياضي
+- سبعة مرافق داخل المستشفى وتسعة تخصصات طبية
+- مطعم حلم ومطعم الحديقة وريحان وجبنة
+- كرة القدم وكرة السلة والبادل
+- معارض لمسية RTL مع صور مصغرة ووضع ملء الشاشة
+- عرض تلقائي للمؤتمر يتوقف فور لمس الشاشة
+- وضع معايرة للعلامات عبر `?calibrate=1`
+- PWA وSerwist للعمل دون اتصال في نسخة الإنتاج
+
+## التشغيل
+
+```powershell
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+افتح:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+المعايرة:
 
-## Learn More
+```text
+http://localhost:3000/?calibrate=1
+```
 
-To learn more about Next.js, take a look at the following resources:
+## التحقق قبل التسليم
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```powershell
+npm run lint
+npm run typecheck
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+أو شغّل:
 
-## Deploy on Vercel
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\verify-phase2.ps1
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## المحتوى والصور
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- الصور موزعة داخل `public/assets` حسب المرفق والوجهة
+- جميع صور العرض محسنة بصيغة WebP وبحد أقصى 2200 بكسل
+- الفهرس الكامل موجود في `docs/ASSET_CATALOG.md`
+- أرشيف مقهى 19 جاهز داخل `public/assets/restaurants/cafe-19` لكنه غير ظاهر في القائمة الأساسية حتى اعتماد إضافته
+- المحتوى الطبي التعريفي يبقى محايدًا إلى أن تعتمد إدارة المستشفى النصوص النهائية
+
+## ملفات التسليم
+
+- `docs/PHASE_TWO_REPORT.md`
+- `docs/ASSET_CATALOG.md`
+- `docs/CONTENT_APPROVAL.md`
+- `docs/KIOSK_DEPLOYMENT.md`
+- `docs/PERFORMANCE.md`
+- `docs/BUILD_REPORT.md`
